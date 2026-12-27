@@ -1,0 +1,39 @@
+nildata 1
+object
+  schema is "djinn.project.v1"
+  name is "anomalous-grimoire-eidolon"
+  version is "v1-rc.1"
+  build is an object
+    driver is "project-unit"
+    licenseFile is "license"
+    versionFile is "version"
+    packageFiles is an array
+      item is "contributors.md"
+      item is "docs"
+      item is "notice.md"
+      item is "readme.md"
+      item is "reference"
+      item is "src"
+      item is "tests"
+    end array
+    command is an array
+      item is "nilcompiler"
+      item is "--no-bundle"
+      item is "--quiet"
+      item is "--output"
+      item is "eidolon-cli.nil"
+      item is "src/cli.ny"
+      item is "src/format.ny"
+      item is "src/ppm.ny"
+      item is "src/codec.ny"
+      item is "src/limits.ny"
+    end array
+    test is an array
+      item is "python3"
+      item is "-B"
+      item is "-m"
+      item is "unittest"
+      item is "tests.test_codec"
+    end array
+  end object
+end object
