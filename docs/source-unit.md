@@ -1,6 +1,6 @@
 # Eidolon source package
 
-The independently versioned source package starts at `v1-rc.1`. Keep
+The independently versioned source package is at `v2`. Keep
 [version](../version) and the [project manifest](../djinn.anomalous-grimoire-eidolon.nildata)
 in sync. The exact Anomalous gitlink determines which commit a system
 build uses. See the [Anomalous repository](https://github.com/exec-software/exec-anomalous)
